@@ -9,7 +9,6 @@ This is the ReelMan Uniform Stitching company's website, running on Next.js. It 
 
 ## Routes
 - `/` — Static site served from `public/index.html`
-- `/health` — Simple Next.js-rendered health page
 
 ## Scripts
 - `npm run dev` — Start development server
